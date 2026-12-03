@@ -1,0 +1,405 @@
+/* =========================================================
+   css_ISPD.css — Hoja de estilos para Compass 2.0
+   © Compass 2.0 · ISPD
+   ========================================================= */
+
+
+/* ----------------------------------------
+  1. VARIABLES GLOBALES Y COLORES
+----------------------------------------- */
+:root {
+  --color-ispd-blue: #2645F5;
+  --color-ispd-light-blue: #A6B5FF;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --font-main: 'Darker Grotesque', sans-serif;
+  --font-accent: 'Kadwa', serif;
+  --background-gray: #f5f7fa;
+}
+
+/* ----------------------------------------
+  2. FUENTES CORPORATIVAS
+----------------------------------------- */
+@font-face {
+  font-family: 'Darker Grotesque';
+  font-style: normal;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/s/darkergrotesque/v8/U9MK6cuh-mLQlC4BKCtayOfARkSVgb381b-W8-QDqXw3qk7183BQYUUAOE8.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'Kadwa';
+  font-style: normal;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/s/kadwa/v11/rnCm-x5V0g7ipiTAT8YUsHXG.woff2) format('woff2');
+}
+
+/* ----------------------------------------
+  3. TIPOGRAFÍA GENERAL
+----------------------------------------- */
+body {
+  font-family: var(--font-main);
+  background-color: var(--background-gray);
+  color: var(--color-black);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-accent);
+  color: var(--color-ispd-blue);
+  margin-bottom: 0.75rem;
+}
+
+/* ----------------------------------------
+  4. CABECERA Y LOGOS
+----------------------------------------- */
+.header-container {
+  background-color: var(--color-ispd-blue);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  height: 64px;
+}
+
+.header-title {
+  font-family: var(--font-accent);
+  font-size: 24px;
+  font-weight: bold;
+  flex: 1;
+  color: var(--color-white);
+}
+
+.header-logo-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 36px;
+}
+
+.header-logo-right {
+  height: 36px;
+}
+
+/* ----------------------------------------
+  5. FOOTER
+----------------------------------------- */
+.footer-container {
+  background-color: var(--color-ispd-blue);
+  color: var(--color-white);
+  text-align: center;
+  padding: 10px;
+  font-size: 13px;
+}
+
+/* ----------------------------------------
+  6. TABLAS (input, output, curvas)
+----------------------------------------- */
+.tabla-input,
+.tabla-output,
+.tabla-curvas {
+  font-family: var(--font-main);
+  background-color: white;
+  border-collapse: collapse;
+  width: 100%;
+  margin: 12px 0;
+}
+
+.tabla-input th,
+.tabla-output th,
+.tabla-curvas th {
+  background-color: var(--color-ispd-blue);
+  color: white;
+  padding: 8px;
+  text-align: center;
+}
+
+.tabla-input td,
+.tabla-output td,
+.tabla-curvas td {
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  text-align: right;
+}
+
+.tabla-input tr:nth-child(even),
+.tabla-output tr:nth-child(even),
+.tabla-curvas tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* ----------------------------------------
+  7. BOTONES Y COMPONENTES
+----------------------------------------- */
+button, .btn {
+  background-color: var(--color-ispd-blue);
+  border: none;
+  color: var(--color-white);
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover, .btn:hover {
+  background-color: var(--color-ispd-light-blue);
+}
+
+/* Botón secundario */
+.btn-secondary {
+  background-color: #ccc;
+  color: #333;
+  font-weight: 500;
+}
+
+/* ----------------------------------------
+  8. SOPORTE MULTILINGÜE
+----------------------------------------- */
+.lang-en, .lang-es, .lang-it {
+  font-family: var(--font-main);
+}
+
+/* ----------------------------------------
+  9. FORMATO NUMÉRICO (EU / US)
+----------------------------------------- */
+.number-eu, .number-us {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+/* ----------------------------------------
+  10. UTILIDADES ADICIONALES
+----------------------------------------- */
+.hidden {
+  display: none !important;
+}
+
+.centered {
+  text-align: center;
+}
+
+.shadow-box {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  padding: 16px;
+  background-color: white;
+}
+
+/* ----------------------------------------
+  11. ADAPTACIONES SHINYDASHBOARD
+----------------------------------------- */
+.skin-blue .main-header .logo {
+  background-color: var(--color-ispd-blue) !important;
+  font-family: var(--font-accent);
+  font-weight: bold;
+  color: var(--color-white) !important;
+}
+
+.skin-blue .main-header .navbar {
+  background-color: var(--color-ispd-blue) !important;
+}
+
+.skin-blue .main-sidebar {
+  background-color: var(--color-ispd-blue) !important;
+}
+
+.skin-blue .sidebar-menu > li.active > a {
+  background-color: var(--color-ispd-light-blue) !important;
+  color: var(--color-white) !important;
+}
+
+.skin-blue .sidebar-menu > li > a {
+  color: var(--color-white) !important;
+  font-family: var(--font-main);
+}
+
+.sidebar-menu .treeview-menu > li > a {
+  color: var(--color-white);
+  padding-left: 20px;
+}
+
+.box {
+  border-radius: 10px;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.08);
+}
+
+/* ----------------------------------------
+  12. BOXES AZUL ISPD CON HEADER REDONDEADO
+----------------------------------------- */
+.box.box-ispd {
+  background-color: white;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+.box.box-ispd > .box-header {
+  background-color: #002F6C !important; /* Azul ISPD */
+  color: white !important;
+  font-weight: bold;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  padding: 12px 16px;
+  font-size: 16px;
+  font-family: var(--font-accent);
+}
+
+/* Estilo específico para la caja de comparación */
+.box.box-ispd.box-comparativa {
+  background-color: white;
+  /*border-radius: 12px;*/
+  box-shadow: 0 2px 8px #A6B5FF; /* rgba(0,0,0,0.12);*/
+  overflow: hidden;
+}
+
+/* Redondea las esquinas superiores del header para que coincidan con la caja */
+.box.box-ispd.box-comparativa > .box-header {
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  color: #A6B5FF;
+}
+
+/* ----------------------------------------
+  13. COLORES CICLADOS PARA GRÁFICOS DE MEDIOS (hasta 25)
+----------------------------------------- */
+:root {
+  --color-medios-1: #2645F5;
+  --color-medios-2: #A6B5FF;
+  --color-medios-3: #00A5E3;
+  --color-medios-4: #FF7F50;
+  --color-medios-5: #1D9BF0;
+  --color-medios-6: #FF0050;
+  --color-medios-7: #1DB954;
+  --color-medios-8: #FFC107;
+  --color-medios-9: #9C27B0;
+  --color-medios-10: #795548;
+  --color-medios-11: #607D8B;
+  --color-medios-12: #E91E63;
+  --color-medios-13: #4CAF50;
+  --color-medios-14: #FF9800;
+  --color-medios-15: #3F51B5;
+  --color-medios-16: #009688;
+  --color-medios-17: #CDDC39;
+  --color-medios-18: #8BC34A;
+  --color-medios-19: #00BCD4;
+  --color-medios-20: #F44336;
+  --color-medios-21: #673AB7;
+  --color-medios-22: #C2185B;
+  --color-medios-23: #0097A7;
+  --color-medios-24: #7CB342;
+  --color-medios-25: #D84315;
+}
+
+/* ----------------------------------------
+  14. SLIDERS
+----------------------------------------- */
+
+/* ---- Contenedor general ---- */
+.slider-wrapper {
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+/* ---- Contenedor visual individual de cada slider ---- */
+.slider-container {
+  background-color: #f7f9fc;
+  border-radius: 8px;
+  padding: 8px 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* ---- Etiqueta del canal ---- */
+.slider-container label {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #002F6C;
+  font-family: var(--font-main);
+  text-align: left;
+  width: 100%;
+}
+
+
+/* ==== Estilo comparador ==== */
+.box-esc { background:#ffffff;border:1px solid #E1E5F0;border-radius:8px;padding:12px; }
+.kpi-card {display:flex;flex-direction:column;align-items:center;justify-content:center;
+           width:110px;height:90px;border-radius:10px;font-family:"Darker Grotesque";}
+.kpi-card h4{margin:0;font-size:20px;font-weight:700}
+.kpi-card span{font-size:14px;font-weight:400}
+.kpi-pos {background:#E6FFE6;color:#009900}   /* verde */
+.kpi-neg {background:#FFE6E6;color:#CC0000}   /* rojo  */
+
+/* ———————————————————— tarjetas KPI ———————————————————— */
+/* Tarjetas KPI (comunes a toda la app) */
+.shadow-box.centered{
+  width:150px;min-height:90px;
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+  border-radius:12px;padding:8px;
+  background:#fff;border:1px solid #e4e6f1;
+  box-shadow:0 2px 4px rgb(0 0 0 / 6%);
+  text-align:center;
+}
+.shadow-box.centered h2{margin:2px 0 4px;font-size:.75rem;font-weight:500;}
+.shadow-box.centered h3{margin:0;font-size:1rem;font-weight:700;color:var(--color-ispd-blue);}
+
+/* altura fija + evitar wrap en la cifra */
+.shadow-box.delta {
+  width: 180px;
+  min-height: 90px;
+}
+.shadow-box.delta h4 {
+  white-space: nowrap;          /* no cortar el número */
+}
+
+
+/* Tabla compacta sin “Show entries / Search” */
+/*.dataTables_wrapper .dataTables_filter,*/
+/*.dataTables_wrapper .dataTables_length{display:none}*/
+
+/* ———————————————————— RESALTAMOS BOX PRINCIPAL "A" ———————————————————— */
+/* Caja “escenario de referencia” */
+.escenario-ref {
+  border: 3px solid #2645F5;     /* azul ISPD */
+  border-radius: 12px;
+  padding: 6px;
+  position: relative;
+  box-shadow: 0 0 8px rgba(38,69,245,.25);
+}
+
+/* Insignia “Referencia” */
+.escenario-ref::before {
+  content: "Referencia";
+  position: absolute;
+  top: -12px;
+  left: 12px;
+  background: #2645F5;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 8px 8px 8px 0;
+}
+
+/* =========================================================
+   15. ESTILOS ADICIONALES PARA COMPARADOR DE ESCENARIOS
+   ========================================================= */
+
+.scenario-box {
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+/* =========================================================
+   16. AJUSTES DE LAYOUT PARA SHINY DASHBOARD
+   ========================================================= */
+
+/* Forza al contenedor principal a tener una altura mínima
+   igual a la de la pantalla para un fondo uniforme. */
+.content-wrapper {
+  min-height: 100vh !important;
+}
